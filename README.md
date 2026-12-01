@@ -24,7 +24,7 @@
 **ruvacodes**
 
 <!-- GITHUB:START -->
-• ⬆️ Push [RuvaS20/ai-…al-diagnosis](https://github.com/RuvaS20/ai-for-medical-diagnosis) – 29/10
+_Quiet week 😴_
 <!-- GITHUB:END -->
 
 </td>
