@@ -24,7 +24,7 @@
 **ruvacodes**
 
 <!-- GITHUB:START -->
-_Quiet week 😴_
+• ⭐ Star [amyjko/crit…us-computing](https://github.com/amyjko/critically-conscious-computing) – 01/12
 <!-- GITHUB:END -->
 
 </td>
