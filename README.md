@@ -33,7 +33,7 @@
 **ruvawrites**
 
 <!-- BLOG:START -->
-• [The Future](https://ruvawrites.pages.dev/blog/soft-rains-future/) – 17/09<br>• [Diamond Tools](https://ruvawrites.pages.dev/blog/scrubs-diamond-tools/) – 06/09<br>• [What's DAT?](https://ruvawrites.pages.dev/blog/scrubs-whats-dat/) – 10/08<br>• [Double Diamonding](https://ruvawrites.pages.dev/blog/scrubs-double-d/) – 07/08<br>• [Co-designing Digital Health](https://ruvawrites.pages.dev/blog/scrubs-intro/) – 05/08
+• [COBRA Diaries: Entry 1](https://ruvawrites.pages.dev/blog/scrubs-cobra-1/) – 08/12<br>• [The Future](https://ruvawrites.pages.dev/blog/soft-rains-future/) – 17/09<br>• [Diamond Tools](https://ruvawrites.pages.dev/blog/scrubs-diamond-tools/) – 06/09<br>• [What's DAT?](https://ruvawrites.pages.dev/blog/scrubs-whats-dat/) – 10/08<br>• [Double Diamonding](https://ruvawrites.pages.dev/blog/scrubs-double-d/) – 07/08
 <!-- BLOG:END -->
 
 </td>
