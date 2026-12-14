@@ -24,7 +24,7 @@
 **ruvacodes**
 
 <!-- GITHUB:START -->
-• ⭐ Star [amyjko/crit…us-computing](https://github.com/amyjko/critically-conscious-computing) – 01/12
+• ⬆️ Push [RuvaS20/ruvawrites](https://github.com/RuvaS20/ruvawrites) – 12/12<br>• ⭐ Star [amyjko/crit…us-computing](https://github.com/amyjko/critically-conscious-computing) – 01/12
 <!-- GITHUB:END -->
 
 </td>
