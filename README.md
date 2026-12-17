@@ -42,7 +42,7 @@
 **ruvalistens**
 
 <!-- SPOTIFY:START -->
-• [Water Fountain by Tune-Yards](https://open.spotify.com/track/57JgKwQ0W5nYvTP2UNcNKF)<br>• [Field by Keaton Henson](https://open.spotify.com/track/67AjFboPMxgP0YEDwBEk46)<br>• [Hit 'Em Up Style by Blu Cantrell](https://open.spotify.com/track/4EJPFBPoRdsyXhiCtHBsVN)<br>• [New Soul by Yael Naim](https://open.spotify.com/track/09nEPqqMCJ5gNioi7M2dth)<br>• [FOREVER by Jessie Reyez](https://open.spotify.com/track/2lVYLiHGIX6GajMqYXF1Un)
+• [Field by Keaton Henson](https://open.spotify.com/track/67AjFboPMxgP0YEDwBEk46)<br>• [Hit 'Em Up Style by Blu Cantrell](https://open.spotify.com/track/4EJPFBPoRdsyXhiCtHBsVN)<br>• [New Soul by Yael Naim](https://open.spotify.com/track/09nEPqqMCJ5gNioi7M2dth)<br>• [FOREVER by Jessie Reyez](https://open.spotify.com/track/2lVYLiHGIX6GajMqYXF1Un)<br>• [Man Don't Care by Jme](https://open.spotify.com/track/04tGB3iBg3EFjmHt7XmOoO)
 <!-- SPOTIFY:END -->
 
 </td>
