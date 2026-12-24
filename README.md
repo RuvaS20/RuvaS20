@@ -24,7 +24,7 @@
 **ruvacodes**
 
 <!-- GITHUB:START -->
-• ⭐ Star [Project-MON…hysio-slicer](https://github.com/Project-MONAI/monai-physio-slicer) – 14/12<br>• ⬆️ Push [RuvaS20/ruvawrites](https://github.com/RuvaS20/ruvawrites) – 12/12<br>• ⭐ Star [amyjko/crit…us-computing](https://github.com/amyjko/critically-conscious-computing) – 01/12
+• ⬆️ Push [RuvaS20/ruvawrites](https://github.com/RuvaS20/ruvawrites) – 24/12<br>• ⭐ Star [Project-MON…hysio-slicer](https://github.com/Project-MONAI/monai-physio-slicer) – 14/12<br>• ⬆️ Push [RuvaS20/ruvawrites](https://github.com/RuvaS20/ruvawrites) – 12/12<br>• ⭐ Star [amyjko/crit…us-computing](https://github.com/amyjko/critically-conscious-computing) – 01/12
 <!-- GITHUB:END -->
 
 </td>
@@ -33,7 +33,7 @@
 **ruvawrites**
 
 <!-- BLOG:START -->
-• [COBRA Diaries: Entry 1](https://ruvawrites.pages.dev/blog/scrubs-cobra-1/) – 08/12<br>• [The Future](https://ruvawrites.pages.dev/blog/soft-rains-future/) – 17/09<br>• [Diamond Tools](https://ruvawrites.pages.dev/blog/scrubs-diamond-tools/) – 06/09<br>• [What's DAT?](https://ruvawrites.pages.dev/blog/scrubs-whats-dat/) – 10/08<br>• [Double Diamonding](https://ruvawrites.pages.dev/blog/scrubs-double-d/) – 07/08
+• [COBRA Diaries: Entry 2](https://ruvawrites.pages.dev/blog/scrubs-cobra-2/) – 11/12<br>• [COBRA Diaries: Entry 1](https://ruvawrites.pages.dev/blog/scrubs-cobra-1/) – 08/12<br>• [The Future](https://ruvawrites.pages.dev/blog/soft-rains-future/) – 17/09<br>• [Diamond Tools](https://ruvawrites.pages.dev/blog/scrubs-diamond-tools/) – 06/09<br>• [What's DAT?](https://ruvawrites.pages.dev/blog/scrubs-whats-dat/) – 10/08
 <!-- BLOG:END -->
 
 </td>
